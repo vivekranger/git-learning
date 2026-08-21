@@ -1,2 +1,2 @@
 Hello Git!
-This is my 1st ammended version
+This is my 2nd ammended version
